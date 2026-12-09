@@ -1,20 +1,20 @@
 {
-  "name": "ansys_mapdl_reader",
-  "package": "ansys-mapdl-reader",
-  "version": "1.0.0",
-  "title": "مكتبة ansys_mapdl_reader — مكتبة ansys للغة APL للغة APL",
-  "description": "مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة ansys.",
-  "entry": "ansys_mapdl_reader_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ansys-mapdl-reader"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ansys_mapdl_reader"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ansys_mapdl_reader"
+ "name": "ansys_mapdl_reader",
+ "package": "ansys-mapdl-reader",
+ "version": "1.0.0",
+ "title": "مكتبة ansys_mapdl_reader للغة APL",
+ "description": "مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة ansys.",
+ "entry": "ansys_mapdl_reader_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ansys-mapdl-reader"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ansys_mapdl_reader"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ansys_mapdl_reader"
 }
